@@ -1,6 +1,7 @@
 import React from "react";
 import { useParams } from "react-router-dom";
 import { useEffect } from "react";
+import { SiClaude } from "react-icons/si";
 import ProjectInfo from "../components/projectPage/ProjectInfo";
 import taskly1 from "../assets/images/projects/taskly/taskly.png";
 import taskly2 from "../assets/images/projects/taskly/login.png";
@@ -8,9 +9,9 @@ import taskly3 from "../assets/images/projects/taskly/projects.png";
 import movieVerse1 from "../assets/images/projects/movieVerse/movieverse.png";
 import movieVerse2 from "../assets/images/projects/movieVerse/movies.png";
 import movieVerse3 from "../assets/images/projects/movieVerse/cart.png";
-import healthLink1 from "../assets/images/projects/healthLink/healthlink.png";
-import healthLink2 from "../assets/images/projects/healthLink/about.png";
-import healthLink3 from "../assets/images/projects/healthLink/appointments.png";
+import aiKb1 from "../assets/images/projects/aiKnowledgeBase/overview.svg";
+import aiKb2 from "../assets/images/projects/aiKnowledgeBase/save-flow.svg";
+import aiKb3 from "../assets/images/projects/aiKnowledgeBase/agents.svg";
 import parkTub1 from "../assets/images/projects/parkTub/home.jpg";
 import parkTub2 from "../assets/images/projects/parkTub/home2.jpg";
 import parkTub3 from "../assets/images/projects/parkTub/payments.jpg";
@@ -23,7 +24,8 @@ import vue from "../assets/images/skills/vue.png";
 import docker from "../assets/images/skills/docker.png";
 import mysql from "../assets/images/skills/mysql.png";
 import react from "../assets/images/skills/react.png";
-import netlify from "../assets/images/skills/netlify.png";
+import python from "../assets/images/skills/python.png";
+import github from "../assets/images/skills/github.png";
 import mapsapi from "../assets/images/skills/mapsapi.png";
 import stripe from "../assets/images/skills/stripe.png";
 import kafka from "../assets/images/skills/kafka.png";
@@ -71,24 +73,6 @@ const projectData = {
     ],
     github: "https://github.com/LuisSilva7/movieVerse-project",
   },
-  3: {
-    id: 3,
-    title: "HealthLink",
-    images: [healthLink1, healthLink2, healthLink3],
-    technologies: [
-      { name: "Html", image: html },
-      { name: "Css", image: css },
-      { name: "React", image: react },
-      { name: "Docker", image: docker },
-      { name: "Netlify", image: netlify },
-    ],
-    points: [
-      "Developed using React, HTML, and CSS, with LocalStorage implemented for session data management.",
-      "Focused on learning React's core concepts by creating a responsive interface for scheduling and managing medical appointments.",
-      "Deployed the platform using Netlify, providing a straightforward hosting solution.",
-    ],
-    github: "https://github.com/LuisSilva7/healthLink-project",
-  },
   4: {
     id: 4,
     title: "ParkTub",
@@ -112,6 +96,21 @@ const projectData = {
       "Created a responsive frontend using React, HTML, and CSS, and integrated the Google Maps API for location visualization.",
     ],
     github: "https://github.com/LuisSilva7/parkTub-project",
+  },
+  5: {
+    id: 5,
+    title: "AI Knowledge Base",
+    images: [aiKb1, aiKb2, aiKb3],
+    technologies: [
+      { name: "Python", image: python },
+      { name: "Claude Code", icon: SiClaude, color: "#D97757" },
+      { name: "GitHub", image: github },
+    ],
+    points: [
+      "A personal AI assistant and knowledge base built with Claude Code, used every day to manage notes, plans, reminders and research on desktop and mobile.",
+      "Specialised AI agents and reusable skills handle recurring tasks, such as summarising videos and researching topics on the web, with web-research agents kept isolated from personal data.",
+      "A tested Python CLI and automation hooks validate every change, scan for secrets and keep everything in sync between devices through GitHub.",
+    ],
   },
 };
 

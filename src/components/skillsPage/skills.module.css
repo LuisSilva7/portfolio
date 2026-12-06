@@ -177,3 +177,37 @@
     font-size: 0.8rem;
   }
 }
+
+.skillIcon {
+  width: 80px;
+  height: 80px;
+  min-width: 80px;
+  margin-right: 20px;
+  padding: 8px;
+}
+
+@media (max-width: 1058px) {
+  .skillIcon {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+    margin-right: 15px;
+  }
+}
+
+@media (max-width: 750px) {
+  .skillIcon {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skillIcon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+  }
+}

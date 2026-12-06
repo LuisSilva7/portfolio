@@ -47,32 +47,37 @@ const ProjectInfo = ({ project }) => {
           <ul className={styles.technologiesList}>
             {project.technologies.map((tech) => (
               <li key={tech.name}>
-                <img
-                  src={tech.image}
-                  alt={tech.name}
-                  className={styles.techImage}
-                />
+                {tech.image ? (
+                  <img
+                    src={tech.image}
+                    alt={tech.name}
+                    className={styles.techImage}
+                  />
+                ) : (
+                  <tech.icon
+                    className={styles.techImage}
+                    style={{ color: tech.color }}
+                    role="img"
+                    aria-label={tech.name}
+                  />
+                )}
               </li>
             ))}
           </ul>
           <div className={styles.buttonsContainer}>
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.button}
-            >
-              VIEW CODE
-            </a>
-            {project.id === 3 && (
+            {project.github ? (
               <a
-                href="https://healthh-linkk.netlify.app"
+                href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.button}
               >
-                LIVE DEMO
+                VIEW CODE
               </a>
+            ) : (
+              <p className={styles.privateNote}>
+                The code is private because the project holds personal data.
+              </p>
             )}
           </div>
         </div>

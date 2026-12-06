@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1c28"/>
+      <stop offset="0.5" stop-color="#2a2a3b"/>
+      <stop offset="1" stop-color="#1f1f32"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4facfe"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <text x="800" y="120" text-anchor="middle" font-size="60" font-weight="700" fill="#ffffff">How a change gets saved</text>
+  <text x="800" y="175" text-anchor="middle" font-size="30" fill="#bbbbbb">Nothing is written without my approval</text>
+
+  <g fill="#2d2d3a" stroke="#4facfe" stroke-opacity="0.5" stroke-width="2">
+    <rect x="55" y="300" width="250" height="320" rx="16"/>
+    <rect x="365" y="300" width="250" height="320" rx="16"/>
+    <rect x="675" y="300" width="250" height="320" rx="16"/>
+    <rect x="985" y="300" width="250" height="320" rx="16"/>
+    <rect x="1295" y="300" width="250" height="320" rx="16"/>
+  </g>
+  <g fill="#4facfe">
+    <circle cx="180" cy="375" r="36"/>
+    <circle cx="490" cy="375" r="36"/>
+    <circle cx="800" cy="375" r="36"/>
+    <circle cx="1110" cy="375" r="36"/>
+    <circle cx="1420" cy="375" r="36"/>
+  </g>
+  <g text-anchor="middle" font-size="36" font-weight="700" fill="#1c1c28">
+    <text x="180" y="388">1</text>
+    <text x="490" y="388">2</text>
+    <text x="800" y="388">3</text>
+    <text x="1110" y="388">4</text>
+    <text x="1420" y="388">5</text>
+  </g>
+  <g text-anchor="middle" font-size="32" font-weight="700" fill="#f0f0f0">
+    <text x="180" y="470">Conversation</text>
+    <text x="490" y="470">Save list</text>
+    <text x="800" y="470">Approval</text>
+    <text x="1110" y="470">Checks</text>
+    <text x="1420" y="470">Sync</text>
+  </g>
+  <g text-anchor="middle" font-size="24" fill="#bbbbbb">
+    <text x="180" y="525">decisions, plans</text>
+    <text x="180" y="560">and results</text>
+    <text x="490" y="525">a preview of</text>
+    <text x="490" y="560">every change</text>
+    <text x="800" y="525">written only</text>
+    <text x="800" y="560">after a yes</text>
+    <text x="1110" y="525">format, links</text>
+    <text x="1110" y="560">and secret scan</text>
+    <text x="1420" y="525">commit and push</text>
+    <text x="1420" y="560">to GitHub</text>
+  </g>
+  <g stroke="#4facfe" stroke-width="3">
+    <line x1="309" y1="460" x2="356" y2="460" marker-end="url(#arrow)"/>
+    <line x1="619" y1="460" x2="666" y2="460" marker-end="url(#arrow)"/>
+    <line x1="929" y1="460" x2="976" y2="460" marker-end="url(#arrow)"/>
+    <line x1="1239" y1="460" x2="1286" y2="460" marker-end="url(#arrow)"/>
+  </g>
+  <text x="800" y="740" text-anchor="middle" font-size="28" fill="#bbbbbb">Desktop and phone always see the same notes</text>
+</svg>

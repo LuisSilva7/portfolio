@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1c28"/>
+      <stop offset="0.5" stop-color="#2a2a3b"/>
+      <stop offset="1" stop-color="#1f1f32"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4facfe"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <text x="800" y="120" text-anchor="middle" font-size="60" font-weight="700" fill="#ffffff">Specialised agents, separated access</text>
+  <text x="800" y="175" text-anchor="middle" font-size="30" fill="#bbbbbb">Each agent has its own model, tools and permissions</text>
+
+  <rect x="560" y="250" width="480" height="160" rx="20" fill="#2d2d3a" stroke="#4facfe" stroke-width="3"/>
+  <g fill="#2d2d3a" stroke="#4facfe" stroke-opacity="0.5" stroke-width="2">
+    <rect x="120" y="560" width="560" height="210" rx="16"/>
+    <rect x="920" y="560" width="560" height="210" rx="16"/>
+  </g>
+  <g text-anchor="middle" font-weight="700" fill="#f0f0f0">
+    <text x="800" y="322" font-size="38" fill="#ffffff">Main assistant</text>
+    <text x="400" y="635" font-size="34">Web research agent</text>
+    <text x="1200" y="635" font-size="34">Transcript analysis agent</text>
+  </g>
+  <g text-anchor="middle" font-size="26" fill="#bbbbbb">
+    <text x="800" y="370">reads and writes the notes</text>
+    <text x="400" y="688">searches the web</text>
+    <text x="1200" y="688">reads one transcript</text>
+  </g>
+  <g text-anchor="middle" font-size="26" fill="#4facfe">
+    <text x="400" y="730">never sees personal data</text>
+    <text x="1200" y="730">no web, no notes</text>
+  </g>
+  <g stroke="#4facfe" stroke-width="3">
+    <line x1="700" y1="414" x2="430" y2="550" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <line x1="900" y1="414" x2="1170" y2="550" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  </g>
+  <g font-size="24" fill="#bbbbbb">
+    <text x="540" y="470" text-anchor="end">task &amp; findings</text>
+    <text x="1060" y="470" text-anchor="start">task &amp; findings</text>
+  </g>
+</svg>

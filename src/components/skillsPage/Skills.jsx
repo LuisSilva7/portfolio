@@ -1,64 +1,124 @@
 import React from "react";
+import {
+  SiAmazonwebservices,
+  SiGithubactions,
+  SiClaude,
+  SiGithubcopilot,
+  SiTypescript,
+  SiNextdotjs,
+  SiAngular,
+} from "react-icons/si";
 import styles from "./skills.module.css";
-import goImage from "../../assets/images/skills/go.png";
+import javaImage from "../../assets/images/skills/java.png";
+import quarkusImage from "../../assets/images/skills/quarkus.png";
+import springbootImage from "../../assets/images/skills/springboot.png";
+import kafkaImage from "../../assets/images/skills/kafka.png";
+import dockerImage from "../../assets/images/skills/docker.png";
+import githubImage from "../../assets/images/skills/github.png";
+import postgresqlImage from "../../assets/images/skills/postgresql.png";
+import mysqlImage from "../../assets/images/skills/mysql.png";
+import pythonImage from "../../assets/images/skills/python.png";
 import sqlImage from "../../assets/images/skills/sql.png";
 import javascriptImage from "../../assets/images/skills/javascript.png";
-import pythonImage from "../../assets/images/skills/python.png";
-import javaImage from "../../assets/images/skills/java.png";
-import cImage from "../../assets/images/skills/c.png";
-import htmlImage from "../../assets/images/skills/html.png";
-import cssImage from "../../assets/images/skills/css.png";
-import springbootImage from "../../assets/images/skills/springboot.png";
-import quarkusImage from "../../assets/images/skills/quarkus.png";
 import reactImage from "../../assets/images/skills/react.png";
-import vueImage from "../../assets/images/skills/vue.png";
-import githubImage from "../../assets/images/skills/github.png";
-import dockerImage from "../../assets/images/skills/docker.png";
-import netlifyImage from "../../assets/images/skills/netlify.png";
-import postmanImage from "../../assets/images/skills/postman.png";
-import intellijImage from "../../assets/images/skills/intellij.png";
-import vscodeImage from "../../assets/images/skills/vscode.png";
+import goImage from "../../assets/images/skills/go.png";
 
+// A skill shows its PNG logo (image) or, when there is none, a brand icon (icon + color).
 const skillCategories = [
   {
-    category: "Languages",
+    category: "Backend",
     skills: [
-      { image: javaImage, name: "Java", description: "OOP Language" },
-      {
-        image: javascriptImage,
-        name: "JavaScript",
-        description: "Web Development",
-      },
-      { image: goImage, name: "Go", description: "Fast Language" },
-      { image: pythonImage, name: "Python", description: "AI & Scripting" },
-      { image: cImage, name: "C", description: "Low-Level Coding" },
-      { image: htmlImage, name: "HTML", description: "Web Structure" },
-      { image: cssImage, name: "CSS", description: "Web Styling" },
-      { image: sqlImage, name: "SQL", description: "Database Queries" },
-    ],
-  },
-  {
-    category: "Frameworks",
-    skills: [
+      { image: javaImage, name: "Java", description: "Main Language" },
+      { image: quarkusImage, name: "Quarkus", description: "Cloud-Native Java" },
       {
         image: springbootImage,
         name: "Spring Boot",
         description: "Java Framework",
       },
-      { image: quarkusImage, name: "Quarkus", description: "Cloud Native" },
-      { image: reactImage, name: "React", description: "Frontend Library" },
-      { image: vueImage, name: "Vue", description: "Lightweight Framework" },
+      { image: kafkaImage, name: "Kafka", description: "Event Streaming" },
     ],
   },
   {
-    category: "Tools",
+    category: "Cloud & DevOps",
     skills: [
-      { image: githubImage, name: "GitHub", description: "Version Control" },
-      { image: postmanImage, name: "Postman", description: "API Testing" },
+      {
+        icon: SiAmazonwebservices,
+        color: "#FF9900",
+        name: "AWS",
+        description: "Cloud Platform",
+      },
       { image: dockerImage, name: "Docker", description: "Containerization" },
-      { image: intellijImage, name: "IntelliJ IDEA", description: "Java IDE" },
-      { image: vscodeImage, name: "VS Code", description: "Code Editor" },
-      { image: netlifyImage, name: "Netlify", description: "Hosting Platform" },
+      {
+        icon: SiGithubactions,
+        color: "#2088FF",
+        name: "GitHub Actions",
+        description: "CI/CD Pipelines",
+      },
+      { image: githubImage, name: "GitHub", description: "Version Control" },
+    ],
+  },
+  {
+    category: "Databases",
+    skills: [
+      {
+        image: postgresqlImage,
+        name: "PostgreSQL",
+        description: "Relational Database",
+      },
+      { image: mysqlImage, name: "MySQL", description: "Relational Database" },
+    ],
+  },
+  {
+    category: "AI",
+    skills: [
+      {
+        icon: SiClaude,
+        color: "#D97757",
+        name: "Claude Code",
+        description: "AI Coding Agent",
+      },
+      {
+        icon: SiGithubcopilot,
+        color: "#FFFFFF",
+        name: "GitHub Copilot",
+        description: "AI Pair Programmer",
+      },
+    ],
+  },
+  {
+    category: "Other Languages & Frontend",
+    skills: [
+      {
+        image: pythonImage,
+        name: "Python",
+        description: "Scripting & Automation",
+      },
+      { image: sqlImage, name: "SQL", description: "Database Queries" },
+      {
+        image: javascriptImage,
+        name: "JavaScript",
+        description: "Web Development",
+      },
+      {
+        icon: SiTypescript,
+        color: "#3178C6",
+        name: "TypeScript",
+        description: "Typed JavaScript",
+      },
+      { image: reactImage, name: "React", description: "Frontend Library" },
+      {
+        icon: SiNextdotjs,
+        color: "#FFFFFF",
+        name: "Next.js",
+        description: "React Framework",
+      },
+      {
+        icon: SiAngular,
+        color: "#DD0031",
+        name: "Angular",
+        description: "Frontend Framework",
+      },
+      { image: goImage, name: "Go", description: "Systems Language" },
     ],
   },
 ];
@@ -69,9 +129,8 @@ const SkillSet = () => {
       <div className={styles.skillSetContent}>
         <h2 className={styles.title}>Skill Set</h2>
         <p className={styles.introduction}>
-          Here are the technologies and tools I use to create diverse projects.
-          I always try to improve my knowledge and learn something new with each
-          project.
+          These are the technologies I use at work and in my own projects, with
+          a focus on backend development and AI-assisted engineering.
         </p>
         {skillCategories.map((category, index) => (
           <div key={index}>
@@ -79,11 +138,20 @@ const SkillSet = () => {
             <div className={styles.skillsGrid}>
               {category.skills.map((skill, skillIndex) => (
                 <div key={skillIndex} className={styles.skillCard}>
-                  <img
-                    src={skill.image}
-                    alt={skill.name}
-                    className={styles.skillImage}
-                  />
+                  {skill.image ? (
+                    <img
+                      src={skill.image}
+                      alt={skill.name}
+                      className={styles.skillImage}
+                    />
+                  ) : (
+                    <skill.icon
+                      className={styles.skillIcon}
+                      style={{ color: skill.color }}
+                      role="img"
+                      aria-label={skill.name}
+                    />
+                  )}
                   <div className={styles.skillInfo}>
                     <h3 className={styles.skillName}>{skill.name}</h3>
                     <p className={styles.skillDescription}>

@@ -1,7 +1,7 @@
 import React from "react";
 import { FaGithub, FaLinkedin, FaEnvelope, FaFileAlt } from "react-icons/fa";
 import styles from "./hero.module.css";
-import cv from "../../assets/docs/CV_updated.pdf";
+import cv from "../../assets/docs/Luis-Silva-CV.pdf";
 
 const Hero = () => {
   return (
@@ -9,7 +9,7 @@ const Hero = () => {
       <div className={styles.animationBackground}></div>
       <div className={styles.heroContent}>
         <h1>Hi, I'm Luís Silva</h1>
-        <p>Information Systems Engineer</p>
+        <p>Backend Software Engineer</p>
         <div className={styles.iconContainer}>
           <a
             href="https://www.linkedin.com/in/luis-silva7/"

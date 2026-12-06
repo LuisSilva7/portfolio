@@ -15,14 +15,20 @@ const About = () => {
             <hr className={styles.topLine} />
             <h2>About Me</h2>
             <p>
-              I'm a Master's student in Engineering and Management of
-              Information Systems, based in Braga, with a passion for
-              problem-solving and software development.
+              I'm a Backend Software Engineer at Critical Techworks, based in
+              Braga, building backend services for a BMW customer financing
+              platform used in several countries.
             </p>
             <p>
-              My expertise lies in backend development, primarily using Java and
-              Spring Boot, paired with the capability to manage frontend tasks,
-              allowing me to deliver end-to-end solutions.
+              I work mainly with Java (Quarkus and Spring Boot), Kafka and AWS,
+              and I use AI tools every day to automate repetitive work and
+              deliver faster. I joined as an intern in 2025 and have been a
+              Software Engineer since 2026.
+            </p>
+            <p>
+              I'm also finishing my Master's in Engineering and Management of
+              Information Systems at the University of Minho (expected March
+              2027).
             </p>
           </div>
           <div className={styles.bottomPart}>

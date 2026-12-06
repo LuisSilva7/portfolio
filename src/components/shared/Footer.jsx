@@ -2,7 +2,7 @@ import React from "react";
 import styles from "./footer.module.css";
 import logoImage from "../../assets/images/LS-logo.png";
 import { FaLinkedin, FaGithub, FaEnvelope, FaFileAlt } from "react-icons/fa";
-import cv from "../../assets/docs/CV_updated.pdf";
+import cv from "../../assets/docs/Luis-Silva-CV.pdf";
 
 const Footer = () => {
   return (

@@ -3,10 +3,28 @@ import { Link } from "react-router-dom";
 import styles from "./projectsList.module.css";
 import project1Image from "../../assets/images/projects/taskly/taskly.png";
 import project2Image from "../../assets/images/projects/movieVerse/movieverse.png";
-import project3Image from "../../assets/images/projects/healthLink/healthlink.png";
+import project5Image from "../../assets/images/projects/aiKnowledgeBase/overview.svg";
 import project4Image from "../../assets/images/projects/parkTub/home.jpg";
 
 const projects = [
+  {
+    id: 5,
+    title: "AI Knowledge Base",
+    description:
+      "A personal AI assistant and knowledge base that I use every day. Built with Claude Code, it keeps my notes, plans, reminders and research organised on desktop and mobile, while specialised AI agents and Python automation take care of repetitive tasks.",
+    images: [project5Image],
+    link: "/projects/5",
+    technologies: ["Python", "Claude Code", "AI Agents", "GitHub"],
+  },
+  {
+    id: 4,
+    title: "ParkTub",
+    description:
+      "ParkTub is a mobile platform designed to simplify parking for users of Transportes Urbanos de Braga (TUB). It provides real-time parking availability updates and integrated payments offering an efficient parking experience.",
+    images: [project4Image],
+    link: "/projects/4",
+    technologies: ["Java", "Spring Boot", "MySQL", "React"],
+  },
   {
     id: 1,
     title: "Taskly",
@@ -23,24 +41,6 @@ const projects = [
       "MovieVerse is an e-commerce platform designed for online movie shopping. It provides a simple interface with filtering options to browse a large collection of films and includes a secure payment system for purchases.",
     images: [project2Image],
     link: "/projects/2",
-    technologies: ["Java", "Spring Boot", "MySQL", "React"],
-  },
-  {
-    id: 3,
-    title: "HealthLink",
-    description:
-      "HealthLink makes scheduling appointments simple and efficient. With an intuitive booking system, users can select their preferred date and time, while healthcare providers can effectively manage their schedules.",
-    images: [project3Image],
-    link: "/projects/3",
-    technologies: ["React"],
-  },
-  {
-    id: 4,
-    title: "ParkTub",
-    description:
-      "ParkTub is a mobile platform designed to simplify parking for users of Transportes Urbanos de Braga (TUB). It provides real-time parking availability updates and integrated payments offering an efficient parking experience.",
-    images: [project4Image],
-    link: "/projects/4",
     technologies: ["Java", "Spring Boot", "MySQL", "React"],
   },
 ];
